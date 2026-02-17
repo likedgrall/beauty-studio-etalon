@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta name="keywords"
+        content="студия здоровья и красоты эталон, эталон Мончегорск, салон красоты мончегорск, салон красоты в мончегорске, маникюр в мончегорске, услуги салона красоты эталон, салон красоты эталон, салон красоты Эталон">
+    <title>Etalon</title>
+    <link rel="stylesheet" href="../css/zero.css">
+    <link rel="stylesheet" href="../css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../css/shop.css">
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/media.css">
+    <link href="https://cdn.jsdelivr.net/gh/oathanrex/font-awesome-pro@main/fontawesome-pro-6.5.2-web/css/all.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="icon" href="../img/логотипы/logoBlack.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <nav class="nav-vertical">
+        <div class="nav__elements">
+            <a class="nav__logo" href="#Header">
+                <img src="../img/логотипы/logoBlack.png" alt="">
+            </a>
+            <h2>Интернет-магазин ЭТАЛОН</h2>
+            <div class="nav__filter">
+                <div class="filter-item">
+                    <span><i class="fa-solid fa-angle-down"></i> Категории</span>
+                    <hr>
+                    <ul id="type"></ul>
+                </div>
+                <div class="filter-item">
+                    <span><i class="fa-solid fa-angle-down"></i> Бренд</span>
+                    <hr>
+                    <ul id="brend"></ul>
+                </div>
+                <div class="filter-buttons">
+                    <button class="reset">Сбросить</button>
+                    <button class="changes">Применить изменения</button>
+                </div>
+            </div>
+            <!-- <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button> -->
+        </div>
+    </nav>
+    <nav class="nav-gorizontal">
+        <div class="container">
+            <div class="nav__elements-gorizontal">
+                <div class="search__block">
+                    <div class="search">
+                        <input id="search" placeholder="Поиск по магазину" type="">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div class="search__list"></div>
+                </div>
+                <div class="nav__info-gorizontal">
+                    <a href="../index.html">Сайт "ЭТАЛОН"</a>
+                    <a href="#">Гарантия</a>
+                </div>
+                <div class="nav__profile-gorizontal">
+                    <a id="shopCase" href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                    <a class="user-profile" href=""><i class="fa-solid fa-user"></i><span id="userName">Гость</span></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="form-wrapper">
+        <button class="close-form-button"><i class="fa-solid fa-times"></i></button>
+        <form action="#" class="register-form">
+            <h2>Регистрация</h2>
+            <div class="input-wrapper">
+                <span id="nameInstruction" class="input-instruction">Имя может содержать от 3 до 10 символов</span>
+                <input required type="text" placeholder="Введите имя" id="name-input">
+            </div>
+            <div class="input-wrapper">
+                <span id="emailInstuction" class="input-instruction">Такая почта уже занята</span>
+                <input required id="email-input" class="email" type="email" placeholder="Введите почту">
+            </div>
+            
+            <div class="password-input-wrapper">
+                <span id="passwordInstruction" class="input-instruction">Пароль должен содержать от 8 до 16 символов</span>
+                <input required id="password-input" type="password" placeholder="Введите пароль">
+                <button type="button" class="toggle-password"><i class="fa-solid fa-eye"></i></button>
+            </div>
+            <button class="register">Зарегистрироваться</button>
+            <span>У вас есть аккаунт? <button type="button" class="switch-to-login">Войти</button></span>
+            <button type="button" class="forgot-password">Забыли пароль</button>
+        </form>
+        <form action="" class="login-form" style="display: none;">
+            <h2>Вход</h2>
+            <input required id="login-name" class="email" type="text" placeholder="Введите имя">
+            <div class="password-input-wrapper"> 
+                <input required id="login-password" type="password" placeholder="Введите пароль">
+                <button type="button" class="toggle-password"><i class="fa-solid fa-eye"></i></button>
+            </div>
+            <button class="login">Войти</button>
+            <span>Нет аккаунта? <button type="button" class="switch-to-register">Зарегистрироваться</button></span>
+            <button type="button" class="forgot-password">Забыли пароль</button>
+        </form>
+    </div>
+    <main>
+        <h2>Все товары</h2>
+        <div class="card-list"></div>
+        <div class="shop-case">
+            <h3>Корзина</h3>
+            <button class="close-menu__shop-case"><i id="shopCaseClose" class="fa-solid fa-circle-xmark"></i></button>
+            <h4 class="all-cost">Стоимость за все: <span id="allCost"></span> ₽</h4>
+            <div class="shop-case__elements">
+
+                <div class="shop-case__list">
+                    
+                </div> 
+                <hr>
+                <div class="shop-case__form">
+                    <form action="">
+                        <h4>Заказ</h4>
+                        <input placeholder="Введите имя" type="text">
+                        <input placeholder="Введите телефон" type="tel">
+                        <textarea placeholder="Комментарий к заказу" name="" id=""></textarea>
+                        <button>Оставить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="buy-info">
+            <button class="close-menu__buy"><i id="iconClose" class="fa-solid fa-circle-xmark"></i></button>
+            <div class="buy-info__elements">
+                <div class="buy-info__photo">
+                    <img src="" alt="">
+                </div>
+                <div class="buy-info__description">
+                    <h3 id="buyInfoName"></h3>
+                    <div class="main__info">
+                        <h4></h4>
+                        <p>
+                            
+                        </p>
+                    </div>
+                    <div class="categorie-brends">
+                        <p>Категория: <span id="buyInfoCategorie"></span></p>
+                        <p>Бренд: <span id="buyInfoBrend"></span></p>
+                        <p>Цена: <span id="buyInfoCost"> </span></p>
+                    </div>
+                    <button id="buyInfoButtonBasket">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="../js/shopStore.js"></script>
+    <script src="../js/shop.js"></script>
+    <!-- <script src="https://kit.fontawesome.com/0dfb09cd7e.js" crossorigin="anonymous"></script> -->
+</body>
+
+</html>

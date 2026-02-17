@@ -1,0 +1,181 @@
+body {
+  background: linear-gradient(#f1dbea, #fcded4);
+  position: relative;
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+
+.container {
+  height: 100%;
+  max-width: 1540px;
+  padding: 0px 32px;
+  margin: auto;
+  width: 100%;
+  position: relative;
+}
+
+/* Навигация */
+
+.hamburger {
+  display: none;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 8px 0;
+  z-index: 1002;
+  transition: 0.4s;
+}
+
+.nav_white {
+  background-color: #f1dbeaf9;
+}
+
+.nav__elements {
+  display: flex;
+  gap: 125px;
+  align-items: center;
+  position: relative;
+}
+
+.nav__logo img {
+  width: 100px;
+}
+
+.nav__links {
+  display: flex;
+  gap: 64px;
+}
+
+.nav__links a {
+  font-size: 17px;
+  color: black;
+  transition: 0.4s;
+}
+
+.nav__links a:hover {
+  transform: scale(1.1);
+}
+
+.nav__phone {
+  position: absolute;
+  right: 0;
+  color: black;
+  transition: 0.4s;
+  font-size: 15px;
+}
+
+.nav__phone:hover {
+  transform: scale(1.1);
+}
+
+/* Главная часть */
+
+header {
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+  padding-top: 170px;
+  display: flex;
+  align-items: center;
+  padding-bottom: 100px;
+
+  & .header__elements {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 10%;
+
+    & .header__info {
+      display: flex;
+      flex-direction: column;
+
+      & h1 {
+        font-size: 54px;
+        opacity: 0.7;
+        margin-bottom: 30px;
+      }
+
+      & p {
+        font-size: 22px;
+        font-weight: 300;
+        margin-bottom: 40px;
+      }
+      & a {
+        background-color: white;
+        width: 300px;
+        color: black;
+        border-radius: 40px;
+        text-align: center;
+        font-size: 24px;
+        padding: 25px 20px;
+      }
+    }
+    & .header__photo {
+        & img {
+            width: 600px;
+        }
+    }
+  }
+}
+
+.shop {
+  background-color: white;
+  padding: 120px 0;
+
+  & h2 {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  & .shop__list {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    & .shop-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 400px;
+      height: 550px;
+      box-shadow: 0px 0px 10px rgba(255, 192, 203, 0.286);
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 40px;
+      
+      & img {
+        height: 225px;
+        background-color: rgb(227, 226, 226);
+      }
+
+      & .shop-card__info {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        padding: 0px 20px;
+        gap: 30px;
+
+        & h3 {
+          font-size: 26px;
+          font-weight: 500;
+        }
+
+        & p {
+          font-size: 16px;
+          line-height: 150%;
+        }
+      }
+      & button {
+        padding: 20px 0;
+        background-color: #f1dbeaf9;
+        color: black;
+        font-size: 24px;
+      }
+    }
+  }
+}
